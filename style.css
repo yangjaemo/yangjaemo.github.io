@@ -101,4 +101,320 @@ transition: 0.3s;
 }
 
 .card:hover {
-transform:
+transform: translateY(-6px);
+box-shadow: 5px 10px 0px #9ccb3b;
+}
+
+.half {
+width: 48%;
+float: left;
+margin: 1%;
+}
+
+.clear {
+clear: both;
+}
+
+/* 취미, 특기 알약 모양 */
+.tags {
+list-style: none;
+padding: 0;
+}
+
+.tags li {
+display: inline-block;
+background-color: #4a453c;
+border-radius: 20px;
+padding: 6px 16px;
+margin: 4px;
+}
+
+.tags li:hover {
+background-color: #e8956b;
+color: #1f1d1a;
+}
+
+/* 각오 */
+.goal {
+background-color: #37332c;
+border-left: 8px solid #9ccb3b;
+border-radius: 10px;
+padding: 15px;
+font-size: 18px;
+}
+
+/* 레시피 카드 */
+.recipe {
+height: 235px;
+}
+
+.recipe ol {
+padding-left: 20px;
+line-height: 1.8;
+}
+
+.ingre {
+color: #e8956b;
+font-size: 14px;
+margin: 5px 0;
+}
+
+/* 링크 */
+a {
+color: #e8956b;
+text-decoration: none;
+}
+
+.btn {
+display: inline-block;
+background-color: #9ccb3b;
+color: #1f1d1a;
+font-weight: bold;
+padding: 10px 25px;
+border-radius: 25px;
+margin: 5px;
+transition: 0.3s;
+}
+
+.btn:hover {
+background-color: #e8956b;
+color: #1f1d1a;
+transform: scale(1.1);
+}
+
+.center {
+text-align: center;
+}
+
+/* 기본 정보 표 */
+.info-table {
+border-collapse: collapse;
+width: 100%;
+}
+
+.info-table th {
+color: #e8956b;
+text-align: left;
+width: 80px;
+padding: 6px 10px;
+border-bottom: 1px dashed #4d483f;
+}
+
+.info-table td {
+padding: 6px 10px;
+border-bottom: 1px dashed #4d483f;
+}
+
+/* 자주 가는 사이트 */
+.links li {
+margin-bottom: 8px;
+}
+
+.links a:hover {
+color: #9ccb3b;
+text-decoration: underline;
+}
+
+/* 회원가입 안내 박스 */
+.join-box {
+background-color: #37332c;
+border: 2px dashed #e8956b;
+border-radius: 15px;
+padding: 10px 25px 25px;
+text-align: center;
+margin-top: 20px;
+}
+
+/* 회원가입 페이지 */
+.form-table {
+width: 100%;
+border-collapse: collapse;
+}
+
+.form-table th {
+width: 160px;
+color: #e8956b;
+text-align: left;
+padding: 12px 10px;
+border-bottom: 1px solid #4d483f;
+}
+
+.form-table td {
+padding: 12px 10px;
+border-bottom: 1px solid #4d483f;
+}
+
+.form-table input[type="text"],
+.form-table input[type="password"],
+.form-table input[type="email"],
+.form-table input[type="tel"],
+.form-table input[type="date"],
+.form-table input[type="number"],
+.form-table select,
+.form-table textarea {
+background-color: #2a2722;
+color: #f2ede4;
+border: 2px solid #4d483f;
+border-radius: 8px;
+padding: 7px 10px;
+font-family: 맑은 고딕;
+}
+
+.form-table input:focus,
+.form-table select:focus,
+.form-table textarea:focus {
+border-color: #9ccb3b;
+outline: none;
+}
+
+.form-table textarea {
+width: 100%;
+}
+
+.form-table input[type="number"] {
+width: 90px;
+}
+
+.form-table input[type="range"] {
+width: 250px;
+accent-color: #9ccb3b;
+vertical-align: middle;
+}
+
+.form-table input[type="color"] {
+width: 60px;
+height: 35px;
+border: 2px solid #4d483f;
+border-radius: 8px;
+background-color: #2a2722;
+vertical-align: middle;
+cursor: pointer;
+}
+
+/* 라디오, 체크박스 색 */
+.form-table input[type="radio"],
+.form-table input[type="checkbox"] {
+accent-color: #9ccb3b;
+}
+
+.form-table label {
+margin-right: 12px;
+}
+
+.small {
+color: #b3ab9d;
+font-size: 13px;
+}
+
+.submit-btn {
+background-color: #9ccb3b;
+color: #1f1d1a;
+font-weight: bold;
+font-size: 16px;
+border: none;
+padding: 10px 30px;
+border-radius: 25px;
+margin: 0 5px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.submit-btn:hover {
+background-color: #e8956b;
+color: #1f1d1a;
+transform: scale(1.1);
+}
+
+.reset-btn {
+background-color: #4a453c;
+color: #f2ede4;
+font-size: 16px;
+border: none;
+padding: 10px 30px;
+border-radius: 25px;
+margin: 0 5px;
+cursor: pointer;
+}
+
+.reset-btn:hover {
+background-color: #5d574c;
+}
+
+/* 폼 상자는 마우스를 올려도 움직이지 않게 */
+.form-box:hover {
+transform: none;
+box-shadow: 5px 5px 0px #4d483f;
+}
+
+/* 학과소개 페이지 - 진로 카드 높이 맞추기 */
+.job {
+height: 185px;
+}
+
+/* ===== 시간표 페이지 ===== */
+.timetable {
+width: 100%;
+border-collapse: collapse;
+table-layout: fixed;
+}
+
+.timetable th,
+.timetable td {
+border: 1px solid #4d483f;
+height: 45px;
+padding: 4px;
+text-align: center;
+font-size: 14px;
+word-break: keep-all;
+}
+
+/* 맨 윗줄 요일 */
+.timetable thead th {
+background-color: #37332c;
+color: #e8956b;
+font-size: 16px;
+height: 45px;
+}
+
+/* 왼쪽 시간 칸 */
+.time-col {
+width: 70px;
+}
+
+.timetable tbody th {
+color: #b3ab9d;
+font-weight: normal;
+font-size: 13px;
+}
+
+/* 과목별 칸 색 */
+.studio {
+background-color: #e8956b;
+color: #1f1d1a;
+}
+
+.brand {
+background-color: #9ccb3b;
+color: #1f1d1a;
+}
+
+.ux {
+background-color: #7fb8d4;
+color: #1f1d1a;
+}
+
+.infodesign {
+background-color: #c9a3e0;
+color: #1f1d1a;
+}
+
+/* .tags li 보다 우선하도록 .tags .web 으로 씀 */
+.tags .web {
+background-color: #e6c55a;
+color: #1f1d1a;
+}
+
+/* 과목 이름은 굵게 */
+.timetable td b {
+font-size: 15px;
+}
