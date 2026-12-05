@@ -715,3 +715,135 @@ color: #f2ede4;
 font-size: 18px;
 margin: 15px 0 0;
 }
+
+
+/* ===== 창의 기능 : 자라는 화분, 감정 괴물, 푸터 ===== */
+
+/* --- 홈 : 자라는 화분 --- */
+.pot-box {
+background-color: #37332c;
+border-radius: 15px;
+padding: 10px 25px 20px;
+text-align: center;
+}
+
+/* 화분 버튼 (버튼 기본 모양 없애기) */
+.pot-btn {
+background: none;
+border: none;
+cursor: pointer;
+padding: 0;
+}
+
+/* 식물이 자라는 자리 (높이를 고정해서 커져도 아래 글씨가 밀리지 않게) */
+.plant-area {
+display: flex;
+align-items: flex-end;
+justify-content: center;
+height: 120px;
+}
+
+.plant {
+font-size: 50px;
+line-height: 1;
+transition: 0.2s;
+}
+
+/* 테라코타 화분 */
+.pot {
+display: block;
+width: 130px;
+height: 70px;
+margin: 0 auto;
+background-color: #c8693f;
+border-top: 14px solid #a9552f;
+border-radius: 4px 4px 40px 40px;
+}
+
+.pot-btn:hover .pot {
+background-color: #d97a50;
+}
+
+.stage-name {
+color: #9ccb3b;
+font-size: 20px;
+font-weight: bold;
+margin: 15px 0 0;
+}
+
+/* --- 진로 : 감정 버튼과 식물 괴물 --- */
+.emotion-btn {
+background-color: #4a453c;
+color: #f2ede4;
+font-family: inherit;
+font-size: 16px;
+border: none;
+border-radius: 25px;
+padding: 8px 20px;
+margin: 0 4px;
+cursor: pointer;
+transition: 0.2s;
+}
+
+.emotion-btn:hover {
+background-color: #e8956b;
+color: #1f1d1a;
+transform: scale(1.1);
+}
+
+.monster {
+background-color: #2a2722;
+border: 3px dashed #4d483f;
+border-radius: 15px;
+padding: 10px 20px;
+text-align: center;
+transition: 0.3s;
+}
+
+.monster-face {
+font-size: 80px;
+line-height: 1.2;
+margin: 10px 0 0;
+}
+
+/* 감정 얼굴을 식물 위에 살짝 겹치기 */
+.monster-emotion {
+font-size: 40px;
+margin-left: -30px;
+}
+
+.monster h3 {
+color: #9ccb3b;
+margin: 5px 0;
+}
+
+/* 감정별 색 (career.js가 class를 바꿔줌) */
+.angry {
+background-color: #4a2a26;
+border: 3px solid #ff6b6b;
+}
+
+.sad {
+background-color: #26343f;
+border: 3px solid #7fb8d4;
+}
+
+.love {
+background-color: #45283d;
+border: 3px solid #f29ac2;
+}
+
+/* --- 모든 페이지 : 푸터 --- */
+.footer {
+border-top: 1px solid #4d483f;
+margin-top: 30px;
+padding-top: 15px;
+text-align: center;
+color: #b3ab9d;
+font-size: 13px;
+line-height: 1.5;
+}
+
+.footer p {
+margin: 3px 0;
+}
