@@ -541,3 +541,53 @@ color: #d8d1c4;
 font-size: 15px;
 margin: 0;
 }
+
+/* ===== 관심사 페이지 ===== */
+.interest {
+overflow: hidden;
+margin-bottom: 20px;
+}
+
+.interest:hover {
+transform: none;
+}
+
+.interest-img {
+float: left;
+width: 180px;
+height: 180px;
+object-fit: cover;
+border-radius: 12px;
+margin: 15px 25px 10px 0;
+}
+
+/* 사진 오른쪽 글 영역 (사진 옆에 딱 붙어서 줄이 생기도록) */
+.interest-text {
+overflow: hidden;
+}
+
+/* 더보기 버튼 */
+.more-btn {
+background-color: #4a453c;
+color: #f2ede4;
+font-family: inherit;
+font-size: 14px;
+border: none;
+border-radius: 20px;
+padding: 6px 18px;
+cursor: pointer;
+}
+
+.more-btn:hover {
+background-color: #e8956b;
+color: #1f1d1a;
+}
+
+/* 더보기를 누르면 보이는 자세한 내용 (처음에는 숨김, 3단계에서 JS로 열기) */
+.more {
+display: none;
+clear: both;
+border-top: 1px dashed #4d483f;
+margin-top: 10px;
+padding-top: 5px;
+}
