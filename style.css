@@ -1,0 +1,303 @@
+/* 프로필 페이지, 레시피 페이지 공통 CSS */
+
+* {
+box-sizing: border-box;
+}
+
+body {
+background: linear-gradient(#2a1b45, #1a1030);
+color: #ffffff;
+font-family: 맑은 고딕;
+width: 900px;
+margin: auto;
+padding: 30px;
+}
+
+h1 {
+color: #9ccb3b;
+text-align: center;
+font-size: 38px;
+text-shadow: 3px 3px #5b3f8a;
+margin-bottom: 5px;
+}
+
+.sub {
+text-align: center;
+color: #f0a500;
+margin-top: 0;
+}
+
+h2 {
+color: #9ccb3b;
+border-bottom: 2px solid #f0a500;
+padding-bottom: 5px;
+margin-top: 10px;
+}
+
+/* 사진 */
+.photo {
+float: left;
+border: 5px solid #9ccb3b;
+border-radius: 15px;
+margin-right: 30px;
+transition: 0.3s;
+}
+
+.photo:hover {
+transform: rotate(5deg) scale(1.1);
+border-color: #f0a500;
+}
+
+.info {
+background-color: #3d2a63;
+border-radius: 15px;
+padding: 10px 25px 20px;
+line-height: 1.9;
+overflow: hidden;
+}
+
+/* 카드 */
+.card {
+background-color: #3d2a63;
+border-radius: 15px;
+padding: 10px 25px 20px;
+box-shadow: 5px 5px 0px #5b3f8a;
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-6px);
+box-shadow: 5px 10px 0px #9ccb3b;
+}
+
+.half {
+width: 48%;
+float: left;
+margin: 1%;
+}
+
+.clear {
+clear: both;
+}
+
+/* 취미, 특기 알약 모양 */
+.tags {
+list-style: none;
+padding: 0;
+}
+
+.tags li {
+display: inline-block;
+background-color: #5b3f8a;
+border-radius: 20px;
+padding: 6px 16px;
+margin: 4px;
+}
+
+.tags li:hover {
+background-color: #f0a500;
+color: #2a1b45;
+}
+
+/* 각오 */
+.goal {
+background-color: #3d2a63;
+border-left: 8px solid #9ccb3b;
+border-radius: 10px;
+padding: 15px;
+font-size: 18px;
+}
+
+/* 레시피 카드 */
+.recipe {
+height: 235px;
+}
+
+.recipe ol {
+padding-left: 20px;
+line-height: 1.8;
+}
+
+.ingre {
+color: #f0a500;
+font-size: 14px;
+margin: 5px 0;
+}
+
+/* 링크 */
+a {
+color: #f0a500;
+text-decoration: none;
+}
+
+.btn {
+display: inline-block;
+background-color: #9ccb3b;
+color: #2a1b45;
+font-weight: bold;
+padding: 10px 25px;
+border-radius: 25px;
+transition: 0.3s;
+}
+
+.btn:hover {
+background-color: #f0a500;
+transform: scale(1.1);
+}
+
+.center {
+text-align: center;
+}
+
+/* 기본 정보 표 */
+.info-table {
+border-collapse: collapse;
+width: 100%;
+}
+
+.info-table th {
+color: #f0a500;
+text-align: left;
+width: 80px;
+padding: 6px 10px;
+border-bottom: 1px dashed #5b3f8a;
+}
+
+.info-table td {
+padding: 6px 10px;
+border-bottom: 1px dashed #5b3f8a;
+}
+
+/* 자주 가는 사이트 */
+.links li {
+margin-bottom: 8px;
+}
+
+.links a:hover {
+color: #9ccb3b;
+text-decoration: underline;
+}
+
+/* 회원가입 안내 박스 */
+.join-box {
+background-color: #3d2a63;
+border: 2px dashed #f0a500;
+border-radius: 15px;
+padding: 10px 25px 25px;
+text-align: center;
+margin-top: 20px;
+}
+
+/* 회원가입 페이지 */
+.form-table {
+width: 100%;
+border-collapse: collapse;
+}
+
+.form-table th {
+width: 160px;
+color: #f0a500;
+text-align: left;
+padding: 12px 10px;
+border-bottom: 1px solid #5b3f8a;
+}
+
+.form-table td {
+padding: 12px 10px;
+border-bottom: 1px solid #5b3f8a;
+}
+
+.form-table input[type="text"],
+.form-table input[type="password"],
+.form-table input[type="email"],
+.form-table input[type="tel"],
+.form-table input[type="date"],
+.form-table input[type="number"],
+.form-table select,
+.form-table textarea {
+background-color: #2a1b45;
+color: #ffffff;
+border: 2px solid #5b3f8a;
+border-radius: 8px;
+padding: 7px 10px;
+font-family: 맑은 고딕;
+}
+
+.form-table input:focus,
+.form-table select:focus,
+.form-table textarea:focus {
+border-color: #9ccb3b;
+outline: none;
+}
+
+.form-table textarea {
+width: 100%;
+}
+
+.form-table input[type="number"] {
+width: 90px;
+}
+
+.form-table input[type="range"] {
+width: 250px;
+accent-color: #9ccb3b;
+vertical-align: middle;
+}
+
+.form-table input[type="color"] {
+width: 60px;
+height: 35px;
+border: 2px solid #5b3f8a;
+border-radius: 8px;
+background-color: #2a1b45;
+vertical-align: middle;
+cursor: pointer;
+}
+
+.form-table label {
+margin-right: 12px;
+}
+
+.small {
+color: #b9a8d9;
+font-size: 13px;
+}
+
+.submit-btn {
+background-color: #9ccb3b;
+color: #2a1b45;
+font-weight: bold;
+font-size: 16px;
+border: none;
+padding: 10px 30px;
+border-radius: 25px;
+margin: 0 5px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.submit-btn:hover {
+background-color: #f0a500;
+transform: scale(1.1);
+}
+
+.reset-btn {
+background-color: #5b3f8a;
+color: #ffffff;
+font-size: 16px;
+border: none;
+padding: 10px 30px;
+border-radius: 25px;
+margin: 0 5px;
+cursor: pointer;
+}
+
+.reset-btn:hover {
+background-color: #7a5bb0;
+}
+
+/* 폼 상자는 마우스를 올려도 움직이지 않게 */
+.form-box:hover {
+transform: none;
+box-shadow: 5px 5px 0px #5b3f8a;
+}

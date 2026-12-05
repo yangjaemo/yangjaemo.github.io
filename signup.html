@@ -1,0 +1,129 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>회원가입</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📝 회원가입</h1>
+<p class="sub">간단한 정보와 함께 취향도 알려주세요.</p>
+
+<div class="card form-box">
+<form action="#" method="post" onsubmit="alert('회원가입이 완료되었습니다. 환영합니다!'); return false;">
+<table class="form-table">
+
+<!-- 1. 텍스트 -->
+<tr>
+<th><label for="userid">아이디</label></th>
+<td><input type="text" id="userid" name="userid" size="25" placeholder="영문, 숫자 4~12자" required></td>
+</tr>
+
+<!-- 2. 비밀번호 -->
+<tr>
+<th><label for="pw">비밀번호</label></th>
+<td><input type="password" id="pw" name="pw" size="25" required></td>
+</tr>
+<tr>
+<th><label for="pw2">비밀번호 확인</label></th>
+<td><input type="password" id="pw2" name="pw2" size="25" required></td>
+</tr>
+
+<!-- 3. 이메일 -->
+<tr>
+<th><label for="email">이메일</label></th>
+<td><input type="email" id="email" name="email" size="30" placeholder="example@email.com"></td>
+</tr>
+
+<!-- 4. 날짜 -->
+<tr>
+<th><label for="birth">생년월일</label></th>
+<td><input type="date" id="birth" name="birth"></td>
+</tr>
+
+<!-- 5. 라디오 버튼 -->
+<tr>
+<th>식물 키워본 경험</th>
+<td>
+<input type="radio" id="p1" name="plant" value="none" checked><label for="p1">없음</label>
+<input type="radio" id="p2" name="plant" value="little"><label for="p2">조금 있음</label>
+<input type="radio" id="p3" name="plant" value="many"><label for="p3">많이 있음</label>
+</td>
+</tr>
+
+<!-- 6. 선택 상자 -->
+<tr>
+<th><label for="food">좋아하는 음식</label></th>
+<td>
+<select id="food" name="food">
+<option value="">-- 선택하세요 --</option>
+<option value="kimchi">김치찜</option>
+<option value="chicken">치킨난반</option>
+<option value="dakbokkeum">닭볶음탕</option>
+<option value="buchu">부추전</option>
+<option value="etc">기타</option>
+</select>
+</td>
+</tr>
+
+<!-- 7. 체크박스 -->
+<tr>
+<th>관심 있는 운동</th>
+<td>
+<input type="checkbox" id="c1" name="sports" value="basketball"><label for="c1">농구</label>
+<input type="checkbox" id="c2" name="sports" value="climbing"><label for="c2">클라이밍</label>
+<input type="checkbox" id="c3" name="sports" value="gym"><label for="c3">헬스</label>
+<input type="checkbox" id="c4" name="sports" value="etc"><label for="c4">기타</label>
+</td>
+</tr>
+
+<!-- 8. 숫자 -->
+<tr>
+<th><label for="count">일주일 운동 횟수</label></th>
+<td><input type="number" id="count" name="count" min="0" max="7" value="0"> 회</td>
+</tr>
+
+<!-- 9. 범위 슬라이더 -->
+<tr>
+<th><label for="cook">요리 실력</label></th>
+<td>초보 <input type="range" id="cook" name="cook" min="0" max="10" value="5"> 고수</td>
+</tr>
+
+<!-- 10. 색상 -->
+<tr>
+<th><label for="color">좋아하는 색</label></th>
+<td><input type="color" id="color" name="color" value="#9ccb3b"></td>
+</tr>
+
+<!-- 11. 텍스트 영역 -->
+<tr>
+<th><label for="msg">남기고 싶은 말</label></th>
+<td><textarea id="msg" name="msg" rows="4" placeholder="자유롭게 남겨주세요."></textarea></td>
+</tr>
+
+<!-- 체크박스 (필수) -->
+<tr>
+<th>약관 동의</th>
+<td>
+<input type="checkbox" id="agree" name="agree" required><label for="agree">이용약관 및 개인정보 수집에 동의합니다. <span class="small">(필수)</span></label>
+</td>
+</tr>
+
+</table>
+
+<br>
+<!-- 12. 제출 버튼 / 13. 초기화 버튼 -->
+<p class="center">
+<input type="submit" value="가입하기" class="submit-btn">
+<input type="reset" value="다시 작성" class="reset-btn">
+</p>
+</form>
+</div>
+
+<br>
+<p class="center"><a href="profile.html" class="btn">◀ 프로필로 돌아가기</a></p>
+
+<br><br>
+
+</body>
+</html>
