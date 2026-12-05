@@ -24,9 +24,12 @@
 <h1>📅 이번 학기 시간표</h1>
 <p class="sub">오프라인 수업 4과목 + 온라인 수업 1과목</p>
 
+<!-- 오늘 요일 안내 문장이 들어갈 자리 (timetable.js에서 채움) -->
+<p id="todayMsg" class="greeting"></p>
+
 <table class="timetable">
 
-<!-- 세로줄 묶음: 나중에 JS로 오늘 요일 줄을 찾을 때 id를 사용함 -->
+<!-- 세로줄 묶음: JS로 오늘 요일 줄을 찾을 때 id를 사용함 -->
 <!-- getDay() 번호에 맞춰서 일요일=day0, 월요일=day1 ... 토요일=day6 -->
 <colgroup>
 <col class="time-col">
@@ -42,13 +45,13 @@
 <thead>
 <tr>
 <th>시간</th>
-<th>월</th>
-<th>화</th>
-<th>수</th>
-<th>목</th>
-<th>금</th>
-<th>토</th>
-<th>일</th>
+<th id="head1">월</th>
+<th id="head2">화</th>
+<th id="head3">수</th>
+<th id="head4">목</th>
+<th id="head5">금</th>
+<th id="head6">토</th>
+<th id="head0">일</th>
 </tr>
 </thead>
 
@@ -182,9 +185,11 @@
 <p class="center"><a href="major.html" class="btn">◀ 학과소개 보기</a></p>
 
 <br><br>
+
 <!-- 맨 위로 버튼 (common.js에서 동작) -->
 <button type="button" id="topBtn">▲ 맨 위로</button>
 
 <script src="common.js"></script>
+<script src="timetable.js"></script>
 </body>
 </html>
