@@ -2,7 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>시간표</title>
+<!-- 휴대폰에서도 화면 폭에 맞게 보이도록 -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시간표 | 양재모 홈페이지</title>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg">
 </head>
@@ -28,6 +30,8 @@
 <!-- 오늘 요일 안내 문장이 들어갈 자리 (timetable.js에서 채움) -->
 <p id="todayMsg" class="greeting"></p>
 
+<!-- 휴대폰처럼 화면이 좁으면 표만 옆으로 밀어서 볼 수 있게 감싸기 -->
+<div class="table-scroll">
 <table class="timetable">
 
 <!-- 세로줄 묶음: JS로 오늘 요일 줄을 찾을 때 id를 사용함 -->
@@ -173,6 +177,7 @@
 </tbody>
 
 </table>
+</div>
 
 <br>
 

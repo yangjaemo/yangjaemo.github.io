@@ -431,7 +431,7 @@ color: #1f1d1a;
 font-size: 15px;
 }
 
-/* ===== 진로 목표 페이지 ===== */
+/* ===== 하는 일·진로 페이지 ===== */
 
 /* 식물 + 감정 = 괴물 */
 .formula {
@@ -583,7 +583,7 @@ background-color: #e8956b;
 color: #1f1d1a;
 }
 
-/* 더보기를 누르면 보이는 자세한 내용 (처음에는 숨김, 3단계에서 JS로 열기) */
+/* 더보기를 누르면 보이는 자세한 내용 (처음에는 숨김, interest.js가 열고 닫음) */
 .more {
 display: none;
 clear: both;
@@ -675,9 +675,9 @@ background-color: #37332c;
 border: 3px solid #9ccb3b;
 border-radius: 15px;
 padding: 20px 25px;
-text-align: center; }
+text-align: center;
+}
 
-  
 /* ===== 관심사 더보기, 갤러리 크게 보기 ===== */
 
 /* 갤러리 사진 : 누를 수 있다는 손가락 모양 + 부드럽게 변하기 */
@@ -846,4 +846,145 @@ line-height: 1.5;
 
 .footer p {
 margin: 3px 0;
+}
+
+/* ===== 작가 링크, 레시피 체크, 휴대폰 화면 ===== */
+
+/* --- 진로 : 아트토이 작가 인스타그램 버튼 --- */
+.artist-links li {
+padding: 0;
+}
+
+.artist-links a {
+display: block;
+color: #f2ede4;
+padding: 6px 16px;
+border-radius: 20px;
+transition: 0.2s;
+}
+
+.artist-links a:hover {
+background-color: #9ccb3b;
+color: #1f1d1a;
+transform: translateY(-3px);
+box-shadow: 0 3px 0 #0f0e0c;
+}
+
+/* --- 레시피 : 조리 순서 체크 --- */
+.recipe li {
+cursor: pointer;
+border-radius: 6px;
+transition: 0.2s;
+}
+
+.recipe li:hover {
+color: #9ccb3b;
+}
+
+/* 완료한 단계 (recipe.js가 class="done"을 붙여줌) */
+.recipe li.done {
+color: #8a8377;
+text-decoration: line-through;
+}
+
+/* 완료한 단계 앞에 체크 표시 붙이기 (::before = 글자 앞에 내용 추가) */
+.recipe li.done::before {
+content: "✔ ";
+display: inline-block;
+color: #9ccb3b;
+margin-right: 4px;
+}
+
+/* --- 시간표 : 화면이 좁으면 표만 옆으로 밀어서 보기 --- */
+.table-scroll {
+overflow-x: auto;
+}
+
+/* ===== 휴대폰 화면 (화면 폭이 700px 이하일 때만 적용) ===== */
+@media (max-width: 700px) {
+
+  /* 고정 폭 900px 대신 화면에 꽉 차게 */
+  body {
+    width: auto;
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  /* 메뉴는 조금 작게 (여러 줄로 나뉘어도 괜찮음) */
+  .menu {
+    border-radius: 20px;
+    padding: 6px;
+  }
+
+  .menu a {
+    font-size: 13px;
+    padding: 5px 9px;
+  }
+
+  /* 2칸, 3칸 카드는 한 줄에 하나씩 */
+  .half,
+  .third {
+    width: 100%;
+    float: none;
+    margin: 0 0 15px 0;
+  }
+
+  /* 높이를 고정했던 카드는 내용만큼 자동으로 */
+  .recipe,
+  .job,
+  .skill,
+  .photo-card {
+    height: auto;
+  }
+
+  /* 자기소개 사진은 가운데에 따로 */
+  .photo {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+  }
+
+  /* 관심사 사진은 카드 위쪽에 꽉 차게 */
+  .interest-img {
+    float: none;
+    width: 100%;
+    height: 200px;
+    margin: 15px 0 0;
+  }
+
+  /* 회원가입 표는 제목과 입력칸을 위아래로 */
+  .form-table th,
+  .form-table td {
+    display: block;
+    width: 100%;
+    border-bottom: none;
+    padding: 6px 0;
+  }
+
+  .form-table tr {
+    display: block;
+    border-bottom: 1px solid #4d483f;
+    padding: 6px 0;
+  }
+
+  .form-table input[type="text"],
+  .form-table input[type="password"],
+  .form-table input[type="email"],
+  .form-table input[type="range"] {
+    width: 100%;
+  }
+
+  /* 시간표는 글씨가 너무 작아지지 않게 최소 폭 유지 (옆으로 밀어서 보기) */
+  .timetable {
+    min-width: 620px;
+  }
+
+  #topBtn {
+    right: 15px;
+    bottom: 15px;
+  }
 }

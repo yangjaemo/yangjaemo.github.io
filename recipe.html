@@ -2,7 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>레시피</title>
+<!-- 휴대폰에서도 화면 폭에 맞게 보이도록 -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>레시피 | 양재모 홈페이지</title>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg">
 </head>
@@ -25,9 +27,16 @@
 <h1>🍳 내가 좋아하는 음식 레시피</h1>
 <p class="sub">좋아하는 음식 4가지를 간단하게 정리했습니다.</p>
 
+<!-- 조리 순서 체크 안내 (recipe.js에서 숫자를 바꿈) -->
+<p class="greeting">👆 조리 순서를 누르면 완료 표시가 돼요. 요리하면서 하나씩 눌러 보세요!</p>
+<p class="center">
+<span class="range-value" id="cookProgress">0 / 12 단계 완료</span>
+<button type="button" class="more-btn" id="resetSteps">처음부터 다시</button>
+</p>
+
 <div class="card half recipe">
 <h2>1. 김치찜</h2>
-<p class="ingre">재료 : 신김치, 돼지고기 목살, 양파, 대파, 고춧가루, 마늘</p>
+<p class="ingre">재료 : 신김치, 돼지고기 목살, 두부, 양파, 대파, 고춧가루, 마늘</p>
 <ol>
 <li>냄비에 양파, 김치, 돼지고기 순서로 올립니다.</li>
 <li>고춧가루, 마늘, 설탕, 물을 넣습니다.</li>
@@ -49,9 +58,9 @@
 <h2>3. 닭볶음탕</h2>
 <p class="ingre">재료 : 닭, 감자, 당근, 양파, 고추장, 고춧가루, 간장</p>
 <ol>
-  <li>닭을 끓는 물에 데친 뒤 헹굽니다.</li>
-  <li>양념과 물을 넣고 끓입니다.</li>
-  <li>감자와 당근을 넣고 20분 더 끓입니다.</li>
+<li>닭을 끓는 물에 데친 뒤 헹굽니다.</li>
+<li>양념과 물을 넣고 끓입니다.</li>
+<li>감자와 당근을 넣고 20분 더 끓입니다.</li>
 </ol>
 </div>
 
@@ -78,5 +87,6 @@
 <button type="button" id="topBtn">▲ 맨 위로</button>
 
 <script src="common.js"></script>
+<script src="recipe.js"></script>
 </body>
 </html>
