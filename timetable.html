@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>시간표</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 상단 메뉴 (모든 페이지 같음, class="now"만 페이지마다 다름) -->
+<ul class="menu">
+<li><a href="index.html">홈</a></li>
+<li><a href="profile.html">자기소개</a></li>
+<li><a href="gallery.html">사진</a></li>
+<li><a href="interest.html">관심사</a></li>
+<li><a href="major.html">학과소개</a></li>
+<li><a href="career.html">진로 목표</a></li>
+<li><a href="timetable.html" class="now">시간표</a></li>
+<li><a href="signup.html">회원가입</a></li>
+<li><a href="recipe.html">레시피</a></li>
+<li><a href="https://www.hansung.ac.kr" target="_blank">학교 홈페이지 ↗</a></li>
+</ul>
+
+<h1>📅 이번 학기 시간표</h1>
+<p class="sub">오프라인 수업 4과목 + 온라인 수업 1과목</p>
+
+<table class="timetable">
+
+<!-- 세로줄 묶음: 나중에 JS로 오늘 요일 줄을 찾을 때 id를 사용함 -->
+<!-- getDay() 번호에 맞춰서 일요일=day0, 월요일=day1 ... 토요일=day6 -->
+<colgroup>
+<col class="time-col">
+<col id="day1">
+<col id="day2">
+<col id="day3">
+<col id="day4">
+<col id="day5">
+<col id="day6">
+<col id="day0">
+</colgroup>
+
+<thead>
+<tr>
+<th>시간</th>
+<th>월</th>
+<th>화</th>
+<th>수</th>
+<th>목</th>
+<th>금</th>
+<th>토</th>
+<th>일</th>
+</tr>
+</thead>
+
+<tbody>
+<!-- 10시: 토요일 브랜드디자인 시작 (2칸 합치기) -->
+<tr>
+<th>10:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="brand" rowspan="2"><b>브랜드디자인</b><br>10:00~12:00<br>510호</td>
+<td></td>
+</tr>
+<!-- 11시: 토요일 칸은 위에서 합쳐져서 쓰지 않음 -->
+<tr>
+<th>11:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<!-- 12시: 점심 -->
+<tr>
+<th>12:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<!-- 13시: 토요일 UX디자인 사례분석 시작 -->
+<tr>
+<th>13:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="ux" rowspan="2"><b>UX디자인 사례분석</b><br>13:00~15:00<br>510호</td>
+<td></td>
+</tr>
+<tr>
+<th>14:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<!-- 15시: 토요일 인포메이션 디자인 시작 -->
+<tr>
+<th>15:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td class="infodesign" rowspan="2"><b>인포메이션 디자인</b><br>15:00~17:00<br>510호</td>
+<td></td>
+</tr>
+<tr>
+<th>16:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<th>17:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<th>18:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<!-- 19시: 월요일 사진촬영 스튜디오 시작 (실제로는 18:55 시작) -->
+<tr>
+<th>19:00</th>
+<td class="studio" rowspan="2"><b>사진촬영 스튜디오</b><br>18:55~21:00<br>510호</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<!-- 20시: 월요일 칸은 위에서 합쳐져서 쓰지 않음 -->
+<tr>
+<th>20:00</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+
+</table>
+
+<br>
+
+<h2>💻 온라인 수업</h2>
+<p>정해진 요일 없이 온라인으로 듣는 수업입니다.</p>
+<ul class="tags">
+<li class="web">웹프로그래밍</li>
+</ul>
+
+<br>
+<p class="center"><a href="major.html" class="btn">◀ 학과소개 보기</a></p>
+
+<br><br>
+
+</body>
+</html>
