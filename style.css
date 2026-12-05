@@ -675,7 +675,7 @@ background-color: #37332c;
 border: 3px solid #9ccb3b;
 border-radius: 15px;
 padding: 20px 25px;
-text-align: center;
+text-align: center; }
 
   
 /* ===== 관심사 더보기, 갤러리 크게 보기 ===== */
@@ -714,5 +714,4 @@ border-radius: 15px;
 color: #f2ede4;
 font-size: 18px;
 margin: 15px 0 0;
-}
 }
