@@ -636,3 +636,44 @@ background-color: #4a453c;
 background-color: #9ccb3b;
 color: #1f1d1a;
 }
+
+
+/* ===== 회원가입 입력 검사 (signup.js) ===== */
+
+/* 입력칸 옆 안내 글씨 (기본은 회색 도움말) */
+.msg {
+color: #b3ab9d;
+font-size: 13px;
+margin-left: 6px;
+}
+
+/* 통과 = 초록 */
+.ok {
+color: #9ccb3b;
+}
+
+/* 다시 확인 = 빨강 */
+.error {
+color: #ff6b6b;
+}
+
+/* 요리 실력 숫자 표시 */
+.range-value {
+display: inline-block;
+background-color: #4a453c;
+color: #9ccb3b;
+font-weight: bold;
+border-radius: 15px;
+padding: 2px 12px;
+margin-left: 10px;
+}
+
+/* 가입 완료 상자 (처음에는 숨김) */
+.welcome-box {
+display: none;
+background-color: #37332c;
+border: 3px solid #9ccb3b;
+border-radius: 15px;
+padding: 20px 25px;
+text-align: center;
+}
