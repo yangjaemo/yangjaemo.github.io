@@ -887,6 +887,30 @@ color: #8a8377;
 text-decoration: line-through;
 }
 
+/* 레시피 제목 옆 진행 상황 (예: 2 / 3, recipe.js가 숫자를 바꿈) */
+.step-count {
+float: right;
+background-color: #4a453c;
+color: #9ccb3b;
+font-size: 14px;
+font-weight: normal;
+letter-spacing: 0;
+border-radius: 12px;
+padding: 2px 12px;
+margin-top: 8px;
+}
+
+/* 단계를 다 끝낸 레시피 카드 (recipe.js가 class="cooked"를 붙여줌) */
+.recipe.cooked {
+box-shadow: 5px 5px 0px #9ccb3b;
+}
+
+.recipe.cooked .step-count {
+background-color: #9ccb3b;
+color: #1f1d1a;
+font-weight: bold;
+}
+
 /* 완료한 단계 앞에 체크 표시 붙이기 (::before = 글자 앞에 내용 추가) */
 .recipe li.done::before {
 content: "✔ ";
