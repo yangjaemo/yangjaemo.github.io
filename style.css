@@ -531,8 +531,13 @@ border-radius: 10px;
 margin-top: 15px;
 }
 
-.photo-card h3 {
+/* 사진 제목 (h2지만 작은 제목처럼 보이게) */
+.photo-card h2 {
 color: #9ccb3b;
+font-size: 1.17em;
+letter-spacing: -0.2px;
+border-bottom: none;
+padding-bottom: 0;
 margin: 10px 0 5px;
 }
 
