@@ -988,3 +988,51 @@ overflow-x: auto;
     bottom: 15px;
   }
 }
+
+/* ===== 마우스를 따라 떨어지는 나뭇잎 (common.js) ===== */
+.leaf {
+position: fixed;
+pointer-events: none;   /* 나뭇잎이 클릭을 가로채지 않게 (아래 버튼이 그대로 눌림) */
+z-index: 50;            /* 사진 크게 보기 화면(100)보다는 아래 */
+user-select: none;
+}
+
+/* 왼쪽으로 흔들리며 떨어지기 */
+.leaf-left {
+animation: leafFallLeft 1.2s ease-in forwards;
+}
+
+/* 오른쪽으로 흔들리며 떨어지기 */
+.leaf-right {
+animation: leafFallRight 1.2s ease-in forwards;
+}
+
+/* @keyframes : 처음(from)부터 끝(to)까지 어떻게 변할지 정하는 애니메이션 */
+@keyframes leafFallLeft {
+from {
+opacity: 1;
+transform: translate(0, 0) rotate(0deg);
+}
+to {
+opacity: 0;
+transform: translate(-25px, 70px) rotate(-120deg);
+}
+}
+
+@keyframes leafFallRight {
+from {
+opacity: 1;
+transform: translate(0, 0) rotate(0deg);
+}
+to {
+opacity: 0;
+transform: translate(25px, 70px) rotate(120deg);
+}
+}
+
+/* 움직임을 줄이도록 설정한 사람(멀미 등)에게는 나뭇잎을 보여주지 않기 */
+@media (prefers-reduced-motion: reduce) {
+  .leaf {
+    display: none;
+  }
+}

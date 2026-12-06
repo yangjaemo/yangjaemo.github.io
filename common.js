@@ -51,3 +51,55 @@ window.addEventListener("scroll", function () {
 topBtn.addEventListener("click", function () {
   window.scrollTo(0, 0);
 });
+
+
+// =============================================
+// 마우스를 따라 떨어지는 나뭇잎 효과
+//  - 너무 많이 나오지 않게 0.12초에 하나씩만 만들기
+//  - 나뭇잎은 클릭을 막지 않음 (style.css의 pointer-events: none)
+// =============================================
+
+var leafIcons = ["🍃", "🌿", "🌱"];   // 떨어질 나뭇잎 종류
+var lastLeafTime = 0;                 // 마지막으로 나뭇잎을 만든 시각
+
+// [이벤트] mousemove : 마우스를 움직일 때마다 계속 실행
+// → 마우스 위치에 나뭇잎 하나를 만들어서 떨어뜨리기
+document.addEventListener("mousemove", function (event) {
+
+  // 지금 시각 (1/1000초 단위). 마지막 나뭇잎에서 120 안 지났으면 만들지 않음
+  var now = Date.now();
+  if (now - lastLeafTime < 120) {
+    return;
+  }
+  lastLeafTime = now;
+
+  // 1. 나뭇잎 요소 새로 만들기
+  var leaf = document.createElement("span");
+  leaf.className = "leaf";
+
+  // 2. 세 가지 나뭇잎 중 하나를 무작위로 고르기 (0, 1, 2 중 하나)
+  var pick = Math.floor(Math.random() * leafIcons.length);
+  leaf.innerHTML = leafIcons[pick];
+
+  // 3. 마우스 위치 바로 아래쪽에 놓기 (event.clientX, clientY = 마우스 좌표)
+  leaf.style.left = (event.clientX + 8) + "px";
+  leaf.style.top = (event.clientY + 8) + "px";
+
+  // 4. 크기도 조금씩 다르게 (14px ~ 21px)
+  leaf.style.fontSize = (14 + Math.random() * 7) + "px";
+
+  // 5. 절반은 왼쪽, 절반은 오른쪽으로 흔들리며 떨어지게
+  if (Math.random() < 0.5) {
+    leaf.className = "leaf leaf-left";
+  } else {
+    leaf.className = "leaf leaf-right";
+  }
+
+  // 6. 화면에 붙이기
+  document.body.appendChild(leaf);
+
+  // 7. 떨어지는 동작(1.2초)이 끝나면 지우기 (안 지우면 계속 쌓임)
+  setTimeout(function () {
+    leaf.remove();
+  }, 1200);
+});
