@@ -393,7 +393,8 @@ height: 45px;
 width: 70px;
 }
 
-.timetable tbody th {
+.timetable tbody th,
+.timetable tfoot th {
 color: #b3ab9d;
 font-weight: normal;
 font-size: 13px;
@@ -420,8 +421,8 @@ background-color: #c9a3e0;
 color: #1f1d1a;
 }
 
-/* .tags li 보다 우선하도록 .tags .web 으로 씀 */
-.tags .web {
+/* 온라인 수업 (웹프로그래밍) - 표 맨 아랫줄 */
+.timetable .web {
 background-color: #e6c55a;
 color: #1f1d1a;
 }
